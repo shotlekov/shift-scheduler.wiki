@@ -7,7 +7,8 @@ Welcome to the Shift Scheduler documentation wiki. This wiki contains comprehens
 ### For Users
 - **[User Guide](User-Guide)** — Complete guide to using the application
 - **[Getting Started](User-Guide#getting-started)** — First-time setup
-- **[Schedule View](User-Guide#schedule-view)** — Viewing and generating schedules
+- **[Schedule View](User-Guide#schedule-view)** — Configuring and generating schedules
+- **[Schedule Grid](User-Guide#schedule-grid)** — Viewing schedules with search and tooltips
 - **[Teams & People](User-Guide#teams--people)** — Managing teams and members
 - **[Availability](User-Guide#availability-exceptions)** — Setting unavailable periods
 - **[Shift Swaps](User-Guide#shift-swaps)** — Requesting and managing swaps
@@ -48,6 +49,7 @@ Shift Scheduler is a desktop application for managing team shift schedules with:
 - **Shift swaps** — Validated peer-to-peer exchanges
 - **Notifications** — Telegram (DM, groups) and Email
 - **Cross-platform** — Linux and Windows executables
+- **Schedule Grid** — Searchable, filterable view with hover tooltips
 
 ## 🏗️ Architecture
 
